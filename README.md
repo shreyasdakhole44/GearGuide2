@@ -31,7 +31,7 @@ Unexpected machine breakdowns stop production and are costly to repair. Maintena
 - 🧱 **Databricks pipeline:** sensor data in Delta Lake, experiments in MLflow.
 
 > ℹ️ Sensor and training data are synthetic, for demonstration.
-
+ <h2> LIVE DEMO :- https://gearguide3.netlify.app/ </h2>
 
 ## ⚙️ Architecture
 
@@ -135,6 +135,8 @@ npm run dev
 `frontend/.env`: `VITE_API_URL=http://localhost:5000`
 
 ## 🔗 Demo
+<img width="1440" height="810" alt="landing" src="https://github.com/user-attachments/assets/d007f1ad-69f3-4b98-be30-f15b809de4bd" />
+<img width="1440" height="810" alt="login" src="https://github.com/user-attachments/assets/e73990f2-0605-4e96-82df-de193032031e" />
 
 
 ## 📄 License
