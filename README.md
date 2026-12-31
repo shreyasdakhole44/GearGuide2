@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.svg" alt="Gear Guide" width="420" />
+GEAR GUIDE
 
 ### Spot machine failures before they stop your factory
 
@@ -15,7 +15,6 @@
 
 </div>
 
-Submitted to the **STACK TRACE Zone Open Source Challenge**, .NET Conf Amravati co-hosted with DevConf Amravati. Individual entry by **Shreyas Prakash Dakhole**.
 
 ## 🎯 Problem
 
@@ -31,13 +30,6 @@ Unexpected machine breakdowns stop production and are costly to repair. Maintena
 
 > ℹ️ Sensor and training data are synthetic, for demonstration.
 
-## 📸 Screenshots
-
-![Landing page](docs/landing.png)
-
-| Sign in | Company registration |
-|---|---|
-| ![Login](docs/login.png) | ![Register](docs/register.png) |
 
 ## ⚙️ Architecture
 
@@ -141,8 +133,10 @@ npm run dev
 `frontend/.env`: `VITE_API_URL=http://localhost:5000`
 
 ## 🔗 Demo
-
-Demo link: _add your live or video URL here_
+DATABRICKS PROOF
+<img width="1911" height="941" alt="gg" src="https://github.com/user-attachments/assets/ece4a25a-910c-4ad9-bfb4-0e8e7b91124a" />
+IBM BOX
+<img width="2492" height="1664" alt="Gemini_Generated_Image_04cefd6eab6b2a14" src="https://github.com/user-attachments/assets/6842cbdd-5824-4cfe-b3b4-787ceef2472a" />
 
 ## 📄 License
 
