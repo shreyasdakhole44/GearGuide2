@@ -1,6 +1,8 @@
 <div align="center">
 
-GEAR GUIDE
+
+<img width="360" height="110" alt="logo" src="https://github.com/user-attachments/assets/7b926da7-9119-4d84-9021-670723313fc1" />
+
 
 ### Spot machine failures before they stop your factory
 
@@ -53,10 +55,8 @@ Notebook: [`databricks/train_on_databricks.py`](databricks/train_on_databricks.p
 2. Reads the table back and trains a Random Forest.
 3. Logs parameters, metrics and the model with **MLflow**.
 
-**Run it:** import the file into your Databricks workspace, attach compute and choose *Run all*. Change `TABLE` if your catalog or schema differs.
-
-The web app does not yet load the model from Databricks.
-
+DATABRICKS PROOF
+<img width="1911" height="941" alt="gg" src="https://github.com/user-attachments/assets/ece4a25a-910c-4ad9-bfb4-0e8e7b91124a" />
 <!-- After YOUR run, upload the two screenshots to docs/ and delete these comment markers.
 **Proof:**
 ![Delta table](docs/databricks-delta-table.png)
@@ -82,6 +82,8 @@ ml_pipeline/   Experimental ML modules
 databricks/    Training notebook
 docs/          Logo and screenshots
 ```
+IBM BOX
+<img width="2492" height="1664" alt="Gemini_Generated_Image_04cefd6eab6b2a14" src="https://github.com/user-attachments/assets/6842cbdd-5824-4cfe-b3b4-787ceef2472a" />
 
 ## 🚀 Setup
 
@@ -133,10 +135,7 @@ npm run dev
 `frontend/.env`: `VITE_API_URL=http://localhost:5000`
 
 ## 🔗 Demo
-DATABRICKS PROOF
-<img width="1911" height="941" alt="gg" src="https://github.com/user-attachments/assets/ece4a25a-910c-4ad9-bfb4-0e8e7b91124a" />
-IBM BOX
-<img width="2492" height="1664" alt="Gemini_Generated_Image_04cefd6eab6b2a14" src="https://github.com/user-attachments/assets/6842cbdd-5824-4cfe-b3b4-787ceef2472a" />
+
 
 ## 📄 License
 
